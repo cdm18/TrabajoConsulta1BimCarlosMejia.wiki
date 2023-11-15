@@ -3,7 +3,7 @@
 
 El método de Simpson 1/3 es un método de integración numérica que se utiliza para aproximar el valor de integrales definidas. Se basa en aproximar la función a integrar mediante un polinomio de segundo grado entre cada par de puntos, y luego calcular el área bajo ese polinomio.
 
-Específicamente, dado un intervalo [a,b] y una función f(x), el método divide el intervalo en un número par de subintervalos, calcula el valor de f(x) en los extremos y en el punto medio de cada subintervalo, y luego usa la siguiente fórmula para aproximar la integral:
+Específicamente, dado un intervalo [a,b] y una función f(x), el método divide el intervalo en un número par de subintervalos, calcula el valor de (x) en los extremos y en el punto medio de cada subintervalo, y luego usa la siguiente fórmula para aproximar la integral:
 
 ![image](https://github.com/cdm18/TrabajoConsulta1BimCarlosMejia/assets/115649470/dfd6d2eb-397e-4ccb-b56a-65a3d7ed4c3b)
 
